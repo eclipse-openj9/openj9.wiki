@@ -9,7 +9,7 @@
 1. export environment variables suitable for the SDK under test 
 1. make -f run_configure.mk   // generates test targets applicable to the platform, implementation and version
 1. make compile               // fetches test material and compiles it, based on build.xml files in the test directories
-1. make < someTestTarget >    // executes the test target
+1. make _< someTestTarget >    // executes the test target (can be test group or specific test). i.e., sanity.functional, extended.system, jdk_math, MauveMultiThreadLoadTest_0, etc
 
 --------------------------------------------------
 
