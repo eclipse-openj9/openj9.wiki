@@ -9,7 +9,7 @@
 1. export environment variables suitable for the SDK under test 
 1. make -f run_configure.mk   // generates test targets applicable to the platform, implementation and version
 1. make compile               // fetches test material and compiles it, based on build.xml files in the test directories
-1. make _< someTestTarget >    // executes the test target (can be test group or specific test). i.e., sanity.functional, extended.system, jdk_math, MauveMultiThreadLoadTest_0, etc
+1. make _< someTestTarget >    // executes the test target (can be test group, level, level.group or specific test). i.e., openjdk (all tests in openjdk group), sanity.functional (all functional tests labelled at sanity level), extended.system (all system tests labelled at extended level), jdk_math (the specific jdk_math target defined as part of openjdk group), MauveMultiThreadLoadTest_0 (the first variation of the specific system test called MauveMultiThreadLoadTest), etc
 
 --------------------------------------------------
 
@@ -18,6 +18,7 @@ Below is a list of common scenarios.  As you can see, the approach to running th
 
 There are a number of degrees of freedom by which you can generate, compile and execute test targets.  Some variants are:
 * test group [functional|system|openjdk|external|perf]  
+* level [sanity|extended|special]
 * jdk version - [8|9|10|11]
 * jdk impl - [openj9|hotspot|sap|ibm]
 * platform - [x64_linux|x64_mac|s390x_linux|ppc64le_linux|aarch64_linux|ppc64_aix]
