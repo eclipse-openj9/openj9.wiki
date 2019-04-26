@@ -22,7 +22,6 @@ There are a number of degrees of freedom by which you can generate, compile and 
 * level [sanity|extended|special]
 * jdk version - [8|9|10|11]
 * jdk impl - [openj9|hotspot|sap|ibm]
-* platform - [x64_linux|x64_mac|s390x_linux|ppc64le_linux|aarch64_linux|ppc64_aix]
 * spec - [linux_x86-64_cmprssptrs|linux_x86-64| etc] - as listed in [buildspecs](https://github.com/eclipse/openj9/tree/master/buildspecs)
 
 JDK_VERSION, JDK_IMPL and SPEC can be auto-detected by our test framework. They are no longer required. 
@@ -30,14 +29,14 @@ JDK_VERSION, JDK_IMPL and SPEC can be auto-detected by our test framework. They 
 If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If users set AUTO_DETECT off, then JDK_VERSION, JDK_IMPL and SPEC values are required. 
 
 ## Specific Test recipes (demonstrative, not an exhaustive list)
-| Test group   | JDK version      | JDK impl  | Platform/Spec   | get.sh options | Env variables  |
-|----------------|----------------|-----------|------------------------------|----------------|----------|
-| [functional](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#functional-tests)     |   8            | openj9 |x64_linux/linux_x86-64_cmprssptrs| -p x64_linux -i openj9   |  export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=functional  |
-| [system](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#system-tests)         |  10  |    openj9   |   x64_linux/linux_x86-64_cmprssptrs | -p x64_linux -i openj9 | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=systemtest   |
-| [openjdk](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#openjdk-tests) |  11 | hotspot |  x64_mac/macos_x86-64 |-p x64_mac -i hotspot | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=openjdk_regression |
-| [openjdk](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#openjdk-tests) |  11 | openj9 |  s390x_linux/linux_390-64_cmprssptrs |-p s390x_linux -i openj9 | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=openjdk_regression <br/>export JDK_CUSTOM_TARGET=java/lang/Class/GetModuleTest.java |
-| [external](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#external-tests)      | 8 |  openj9  | x86_linux/linux_x86-64_cmprssptrs | -p x64_linux -i openj9  | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=thirdparty_containers|
-| [perf](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#perf-tests)  |  11  |  openj9 |  x86_linux/linux_x86-64_cmprssptrs | -p x64_linux -i openj9  |export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=performance|
+| Test group   | JDK version      | JDK impl  | Platform/Spec   | Env variables  |
+|----------------|----------------|-----------|------------------------------|----------|
+| [functional](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#functional-tests)     |   8            | openj9 |x64_linux/linux_x86-64_cmprssptrs| export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=functional  |
+| [system](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#system-tests)         |  10  |    openj9   |   x64_linux/linux_x86-64_cmprssptrs | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=systemtest   |
+| [openjdk](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#openjdk-tests) |  11 | hotspot |  x64_mac/macos_x86-64 |export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=openjdk_regression |
+| [openjdk](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#openjdk-tests) |  11 | openj9 |  s390x_linux/linux_390-64_cmprssptrs |export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=openjdk_regression <br/>export JDK_CUSTOM_TARGET=java/lang/Class/GetModuleTest.java |
+| [external](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#external-tests)      | 8 |  openj9  | x86_linux/linux_x86-64_cmprssptrs | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=thirdparty_containers|
+| [perf](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#perf-tests)  |  11  |  openj9 |  x86_linux/linux_x86-64_cmprssptrs | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=performance|
 
 ## Functional tests
 ### Run extended functional tests on jdk8_x86-64_linux_openj9 SDK
