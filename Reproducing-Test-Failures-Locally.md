@@ -31,12 +31,12 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 ## Specific Test recipes (demonstrative, not an exhaustive list)
 | Test group   | JDK version      | JDK impl  | Platform/Spec   | get.sh options | Env variables  |
 |----------------|----------------|-----------|------------------------------|----------------|----------|
-| [functional](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#functional-tests)     |   8            | openj9 |x64_linux/linux_x86-64_cmprssptrs| -p x64_linux -i openj9   |  export JAVA_BIN=/someLocation/jre/bin <br/>export BUILD_LIST=functional  |
-| [system](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#system-tests)         |  10  |    openj9   |   x64_linux/linux_x86-64_cmprssptrs | -p x64_linux -i openj9 | export JAVA_BIN=/someLocation/bin <br/>export BUILD_LIST=systemtest   |
-| [openjdk](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#openjdk-tests) |  11 | hotspot |  x64_mac/macos_x86-64 |-p x64_mac -i hotspot | export JAVA_BIN=/someLocation/bin <br/>export BUILD_LIST=openjdk_regression |
-| [openjdk](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#openjdk-tests) |  11 | openj9 |  s390x_linux/linux_390-64_cmprssptrs |-p s390x_linux -i openj9 | export JAVA_BIN=/someLocation/bin <br/>export BUILD_LIST=openjdk_regression <br/>export JDK_CUSTOM_TARGET=java/lang/Class/GetModuleTest.java |
-| [external](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#external-tests)      | 8 |  openj9  | x86_linux/linux_x86-64_cmprssptrs | -p x64_linux -i openj9  | export JAVA_BIN=/someLocation/jre/bin <br/>export BUILD_LIST=thirdparty_containers|
-| [perf](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#perf-tests)  |  11  |  openj9 |  x86_linux/linux_x86-64_cmprssptrs | -p x64_linux -i openj9  |export JAVA_BIN=/someLocation/bin <br/>export BUILD_LIST=performance|
+| [functional](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#functional-tests)     |   8            | openj9 |x64_linux/linux_x86-64_cmprssptrs| -p x64_linux -i openj9   |  export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=functional  |
+| [system](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#system-tests)         |  10  |    openj9   |   x64_linux/linux_x86-64_cmprssptrs | -p x64_linux -i openj9 | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=systemtest   |
+| [openjdk](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#openjdk-tests) |  11 | hotspot |  x64_mac/macos_x86-64 |-p x64_mac -i hotspot | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=openjdk_regression |
+| [openjdk](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#openjdk-tests) |  11 | openj9 |  s390x_linux/linux_390-64_cmprssptrs |-p s390x_linux -i openj9 | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=openjdk_regression <br/>export JDK_CUSTOM_TARGET=java/lang/Class/GetModuleTest.java |
+| [external](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#external-tests)      | 8 |  openj9  | x86_linux/linux_x86-64_cmprssptrs | -p x64_linux -i openj9  | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=thirdparty_containers|
+| [perf](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#perf-tests)  |  11  |  openj9 |  x86_linux/linux_x86-64_cmprssptrs | -p x64_linux -i openj9  |export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=performance|
 
 ## Functional tests
 ### Run extended functional tests on jdk8_x86-64_linux_openj9 SDK
@@ -45,7 +45,7 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests -p x64_linux -i openj9
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export JAVA_BIN=/someLocation/jre/bin export BUILD_LIST=functional` ) - for jdk8, JAVA_BIN -> jre/bin
+* export environment variables matching the SDK under test ( `export TEST_JDK_HOME=/someLocation export BUILD_LIST=functional` )
 * make -f run_configure.mk
 * make compile
 * make _extended.functional
@@ -56,7 +56,7 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests -p x64_linux -i openj9
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export JAVA_BIN=/someLocation/bin export BUILD_LIST=functional` ) 
+* export environment variables matching the SDK under test ( `export TEST_JDK_HOME=/someLocation export BUILD_LIST=functional` ) 
 * make -f run_configure.mk
 * make compile
 * make -C ../functional/JIT_Test -f autoGen.mk _sanity
@@ -68,7 +68,7 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests -p x64_linux -i openj9
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export JAVA_BIN=/someLocation/bin export BUILD_LIST=systemtest` )
+* export environment variables matching the SDK under test ( `export TEST_JDK_HOME=/someLocation export BUILD_LIST=systemtest` )
 * make -f run_configure.mk
 * make compile
 * make _sanity.system
@@ -80,7 +80,7 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests -p x64_mac -i hotspot
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export JAVA_BIN=/someLocation/bin
+* export environment variables matching the SDK under test ( `export TEST_JDK_HOME=/someLocation
  export BUILD_LIST=openjdk_regression` )
 * make -f run_configure.mk
 * make compile
@@ -95,7 +95,7 @@ For this example, let's run a currently excluded test, java/lang/Class/GetModule
 * cd TestConfig
 * export environment variables matching the SDK under test 
 ( 
-`export JAVA_BIN=/someLocation/bin 
+`export TEST_JDK_HOME=/someLocation
 export BUILD_LIST=openjdk_regression 
 export JDK_CUSTOM_TARGET=java/lang/Class/GetModuleTest.java` 
 )
@@ -110,7 +110,7 @@ export JDK_CUSTOM_TARGET=java/lang/Class/GetModuleTest.java`
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests -p x64_linux -i openj9
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export JAVA_BIN=/someLocation/jre/bin export BUILD_LIST=thirdparty_containers` ) - for jdk8, JAVA_BIN -> jre/bin
+* export environment variables matching the SDK under test ( `export TEST_JDK_HOME=/someLocation export BUILD_LIST=thirdparty_containers` )
 * make -f run_configure.mk
 * make compile
 * make _scala_test
@@ -122,8 +122,7 @@ export JDK_CUSTOM_TARGET=java/lang/Class/GetModuleTest.java`
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests -p x64_linux -i openj9
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export JAVA_BIN=/someLocation/bin export BUILD_LIST=performance` )
+* export environment variables matching the SDK under test ( `export TEST_JDK_HOME=/someLocation export BUILD_LIST=performance` )
 * make -f run_configure.mk
 * make compile
 * make _IdleMicrobenchmark_J9
-
