@@ -2,9 +2,10 @@
 0. Ensure test machine is set up with [test prereqs](https://github.com/eclipse/openj9/blob/master/test/docs/Prerequisites.md).
 
 1. Build or download/unpack the SDK to /someLocation
+1. export TEST_JDK_HOME=/someLocation
 1. git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation)
 1. cd openjdk-tests
-1. ./get.sh -t /testLocation/openjdk-tests -p < somePlatform > -i < someImpl >
+1. ./get.sh -t /testLocation/openjdk-tests
 1. cd TestConfig
 1. export environment variables suitable for the SDK under test 
 1. make -f run_configure.mk   // generates test targets applicable to the platform, implementation and version
@@ -41,22 +42,24 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 ## Functional tests
 ### Run extended functional tests on jdk8_x86-64_linux_openj9 SDK
 * Build or unpack the jdk8_x86-64_linux_openj9 SDK to /someLocation
+* export TEST_JDK_HOME=/someLocation
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests -p x64_linux -i openj9
+* ./get.sh -t /testLocation/openjdk-tests
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export TEST_JDK_HOME=/someLocation export BUILD_LIST=functional` )
+* export environment variables matching the SDK under test ( `export BUILD_LIST=functional` )
 * make -f run_configure.mk
 * make compile
 * make _extended.functional
 
 ### Run the sanity tests in the functional/JLM_Tests directory on jdk10_x86-64_linux_openj9 SDK
 * Build or unpack the jdk10_x86-64_linux_openj9 SDK to /someLocation
+* export TEST_JDK_HOME=/someLocation
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests -p x64_linux -i openj9
+* ./get.sh -t /testLocation/openjdk-tests
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export TEST_JDK_HOME=/someLocation export BUILD_LIST=functional` ) 
+* export environment variables matching the SDK under test ( `export BUILD_LIST=functional` ) 
 * make -f run_configure.mk
 * make compile
 * make -C ../functional/JIT_Test -f autoGen.mk _sanity
@@ -64,11 +67,12 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 ## System tests
 ### Run sanity system tests on jdk10_x86-64_linux_openj9 SDK
 * Build or unpack the jdk10_x86-64_linux_openj9 SDK to /someLocation
+* export TEST_JDK_HOME=/someLocation
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests -p x64_linux -i openj9
+* ./get.sh -t /testLocation/openjdk-tests
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export TEST_JDK_HOME=/someLocation export BUILD_LIST=systemtest` )
+* export environment variables matching the SDK under test ( `export BUILD_LIST=systemtest` )
 * make -f run_configure.mk
 * make compile
 * make _sanity.system
@@ -76,12 +80,12 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 ## OpenJDK tests
 ### Run sanity openjdk tests on jdk11_x64_macos_hotspot SDK
 * Build or unpack the jdk11_x64_macos_hotspot SDK to /someLocation
-* git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
+* export TEST_JDK_HOME=/someLocation
+* git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation)
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests -p x64_mac -i hotspot
+* ./get.sh -t /testLocation/openjdk-tests
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export TEST_JDK_HOME=/someLocation
- export BUILD_LIST=openjdk_regression` )
+* export environment variables matching the SDK under test ( `export BUILD_LIST=openjdk_regression` )
 * make -f run_configure.mk
 * make compile
 * make _sanity.openjdk
@@ -89,14 +93,14 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 ### Run specific test class from openjdk tests on jdk11-linux-s390x-openj9 SDK
 For this example, let's run a currently excluded test, java/lang/Class/GetModuleTest.java found in [exclude file](https://github.com/AdoptOpenJDK/openjdk-tests/blob/master/openjdk_regression/ProblemList_openjdk11-openj9.txt)
 * Build or unpack the jdk11-linux-s390x-openj9 SDK to /someLocation
+* export TEST_JDK_HOME=/someLocation
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests -p s390x_linux -i openj9
+* ./get.sh -t /testLocation/openjdk-tests
 * cd TestConfig
 * export environment variables matching the SDK under test 
 ( 
-`export TEST_JDK_HOME=/someLocation
-export BUILD_LIST=openjdk_regression 
+`export BUILD_LIST=openjdk_regression 
 export JDK_CUSTOM_TARGET=java/lang/Class/GetModuleTest.java` 
 )
 * make -f run_configure.mk
@@ -106,11 +110,12 @@ export JDK_CUSTOM_TARGET=java/lang/Class/GetModuleTest.java`
 ## External tests
 ### Run scala tests in external group on jdk8-x86-64_linux_openj9 SDK (in Docker container)
 * Build or unpack the jdk8-x86-64_linux_openj9 SDK to /someLocation
+* export TEST_JDK_HOME=/someLocation
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests -p x64_linux -i openj9
+* ./get.sh -t /testLocation/openjdk-tests
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export TEST_JDK_HOME=/someLocation export BUILD_LIST=thirdparty_containers` )
+* export environment variables matching the SDK under test ( `export BUILD_LIST=thirdparty_containers` )
 * make -f run_configure.mk
 * make compile
 * make _scala_test
@@ -118,11 +123,12 @@ export JDK_CUSTOM_TARGET=java/lang/Class/GetModuleTest.java`
 ## Perf tests
 ### Run idle_micro bench in perf group on jdk11-x86-64_linux_openj9 SDK
 * Build or unpack the jdk11-x86-64_linux_openj9 SDK to /someLocation
+* export TEST_JDK_HOME=/someLocation
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests -p x64_linux -i openj9
+* ./get.sh -t /testLocation/openjdk-tests
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export TEST_JDK_HOME=/someLocation export BUILD_LIST=performance` )
+* export environment variables matching the SDK under test ( `export BUILD_LIST=performance` )
 * make -f run_configure.mk
 * make compile
 * make _IdleMicrobenchmark_J9
