@@ -35,7 +35,7 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 | [system](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#system-tests)         |  10  |    openj9   |   x64_linux/linux_x86-64_cmprssptrs | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=systemtest   |
 | [openjdk](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#openjdk-tests) |  11 | hotspot |  x64_mac/macos_x86-64 |export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=openjdk_regression |
 | [openjdk](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#openjdk-tests) |  11 | openj9 |  s390x_linux/linux_390-64_cmprssptrs |export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=openjdk_regression <br/>export JDK_CUSTOM_TARGET=java/lang/Class/GetModuleTest.java |
-| [external](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#external-tests)      | 8 |  openj9  | x86_linux/linux_x86-64_cmprssptrs | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=thirdparty_containers|
+| [external](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#external-tests)      | 8 |  openj9  | x86_linux/linux_x86-64_cmprssptrs | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=external|
 | [perf](https://github.com/eclipse/openj9/wiki/Reproducing-Test-Failures-Locally/#perf-tests)  |  11  |  openj9 |  x86_linux/linux_x86-64_cmprssptrs | export TEST_JDK_HOME=/someLocation <br/>export BUILD_LIST=performance|
 
 ## Functional tests
@@ -114,7 +114,7 @@ export JDK_CUSTOM_TARGET=java/lang/Class/GetModuleTest.java`
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export BUILD_LIST=thirdparty_containers` )
+* export environment variables matching the SDK under test ( `export BUILD_LIST=external` )
 * make -f run_configure.mk
 * make compile
 * make _scala_test
