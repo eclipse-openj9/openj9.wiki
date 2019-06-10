@@ -2,7 +2,7 @@
 0. Ensure test machine is set up with [test prereqs](https://github.com/eclipse/openj9/blob/master/test/docs/Prerequisites.md).
 
 1. Build or download/unpack the SDK to /someLocation
-1. export TEST_JDK_HOME=/someLocation // set test JDK home. On windows, window path format is expected. (i.e., TEST_JDK_HOME=C:\someLocation )
+1. export TEST_JDK_HOME=/someLocation // set test JDK home. On windows, the windows path format is expected. (i.e., TEST_JDK_HOME=C:\someLocation )
 1. git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation)
 1. cd openjdk-tests
 1. ./get.sh -t /testLocation/openjdk-tests
