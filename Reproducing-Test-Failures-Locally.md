@@ -1,7 +1,10 @@
 ## General steps
+
+These are the general steps that we apply to running a great variety of tests.  We use TestKitGen, a thin veneer used to standardize the diverse set of test frameworks employed by the underlying tests.
+
 0. Ensure test machine is set up with [test prereqs](https://github.com/eclipse/openj9/blob/master/test/docs/Prerequisites.md).
 
-1. Build or download/unpack the SDK to /someLocation
+1. Build or download/unpack the SDK you want to test to /someLocation
 1. export TEST_JDK_HOME=/someLocation // set test JDK home. On windows, the windows path format is expected. (i.e., TEST_JDK_HOME=C:\someLocation )
 1. git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation)
 1. cd openjdk-tests
