@@ -92,10 +92,9 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * make compile
 * make _sanity.openjdk
 
-**Note**: if tests need native libraries, please export native library path `JDK_NATIVE_TEST_PATH` and/or `HOTSPOT_NATIVE_TEST_PATH`. For example,
+**Note**: if tests need native libraries, please export test image path. For example,
 ```
-export JDK_NATIVE_TEST_PATH = yourOpenjdkTestImageLocation/jdk/jtreg/native
-export HOTSPOT_NATIVE_TEST_PATH = yourOpenjdkTestImageLocation/hotspot/jtreg/native
+export TESTIMAGE_PATH = yourTestImageLocation
 ```
 
 ### Run specific test class from openjdk tests on jdk11-linux-s390x-openj9 SDK
@@ -106,11 +105,19 @@ For this example, let's run a currently excluded test, java/lang/Class/GetModule
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
 * cd TestConfig
-* export environment variables matching the SDK under test 
-( 
-`export BUILD_LIST=openjdk 
-export JDK_CUSTOM_TARGET=java/lang/Class/GetModuleTest.java` 
-)
+* export environment variables matching the SDK under test
+```
+export BUILD_LIST=openjdk 
+```
+```
+export JDK_CUSTOM_TARGET=test/jdk/java/lang/Class/GetModuleTest.java
+```
+or
+```
+export JDK_CUSTOM_TARGET=jdk/test/java/lang/Class/GetModuleTest.java
+``` 
+depends on openjdk test path
+
 * make -f run_configure.mk
 * make compile
 * make _jdk_custom
