@@ -110,11 +110,11 @@ For this example, let's run a currently excluded test, java/lang/Class/GetModule
 export BUILD_LIST=openjdk 
 ```
 ```
-export JDK_CUSTOM_TARGET=test/jdk/java/lang/Class/GetModuleTest.java
+export JDK_CUSTOM_TARGET=test/jdk/java/lang/Class/GetModuleTest.java // <- in jdk9+, tests are in test/jdk/*
 ```
 or
 ```
-export JDK_CUSTOM_TARGET=jdk/test/java/lang/Class/GetModuleTest.java
+export JDK_CUSTOM_TARGET=jdk/test/java/lang/Class/GetModuleTest.java // <- in jdk8, tests are in jdk/test/*
 ``` 
 depends on openjdk test path
 
