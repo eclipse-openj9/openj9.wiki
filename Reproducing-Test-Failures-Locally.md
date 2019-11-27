@@ -130,7 +130,7 @@ depends on openjdk test path
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
 * cd TestConfig
-* export environment variables matching the SDK under test ( `export BUILD_LIST=external` )
+* export environment variables matching the SDK under test ( `export BUILD_LIST=external/scala` and `export EXTRA_DOCKER_ARGS="-v $TEST_JDK_HOME:/opt/java/openjdk"` )
 * make -f run_configure.mk
 * make compile
 * make _scala_test
