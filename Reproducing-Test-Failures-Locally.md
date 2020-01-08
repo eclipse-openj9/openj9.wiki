@@ -27,7 +27,7 @@ There are a number of degrees of freedom by which you can generate, compile and 
 * jdk impl - [openj9|hotspot|sap|ibm]
 * spec - [linux_x86-64_cmprssptrs|linux_x86-64| etc] - as listed in [buildspecs](https://github.com/eclipse/openj9/tree/master/buildspecs)
 
-JDK_VERSION, JDK_IMPL and SPEC can be auto-detected by our test framework. They are no longer required. 
+JDK_VERSION, JDK_IMPL and SPEC can be auto-detected by our test framework, so setting those environment variables explicitly is no longer required. 
 
 If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If users set AUTO_DETECT off, then JDK_VERSION, JDK_IMPL and SPEC values are required. 
 
