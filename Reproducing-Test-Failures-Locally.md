@@ -59,9 +59,9 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
 * cd TKG
-* export environment variables matching the SDK under test ( `export BUILD_LIST=functional` ) 
+* export environment variables matching the SDK under test ( `export BUILD_LIST=functional/JLM_Tests` ) 
 * make compile
-* make -C ../functional/JIT_Test -f autoGen.mk _sanity
+* make _sanity
 
 ## System tests
 ### Run sanity system tests on jdk10_x86-64_linux_openj9 SDK
