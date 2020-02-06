@@ -10,7 +10,7 @@ These are the general steps that we apply to running a great variety of tests.  
 1. cd openjdk-tests
 1. ./get.sh -t /testLocation/openjdk-tests
 1. cd TKG
-1. export environment variables suitable for the SDK under test 
+1. export environment variables suitable for the SDK under test (i.e., export BUILD_LIST=functional )
 1. make compile               // fetches test material and compiles it, based on build.xml files in the test directories
 1. make _< someTestTarget >    // executes the test target (can be test group, level, level.group or specific test). i.e., openjdk (all tests in openjdk group), sanity.functional (all functional tests labelled at sanity level), extended.system (all system tests labelled at extended level), jdk_math (the specific jdk_math target defined as part of openjdk group), MauveMultiThreadLoadTest_0 (the first variation of the specific system test called MauveMultiThreadLoadTest), etc
 
