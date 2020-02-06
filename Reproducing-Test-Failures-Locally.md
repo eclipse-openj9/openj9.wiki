@@ -48,7 +48,7 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
 * cd TKG
-* export environment variables matching the SDK under test ( `export BUILD_LIST=functional` )
+* export BUILD_LIST=functional
 * make compile
 * make _extended.functional
 
@@ -59,7 +59,7 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
 * cd TKG
-* export environment variables matching the SDK under test ( `export BUILD_LIST=functional/JLM_Tests` ) 
+* export BUILD_LIST=functional/JLM_Tests
 * make compile
 * make _sanity
 
@@ -71,7 +71,7 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
 * cd TKG
-* export environment variables matching the SDK under test ( `export BUILD_LIST=system` )
+* export BUILD_LIST=system
 * make compile
 * make _sanity.system
 
@@ -83,7 +83,7 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
 * cd TKG
-* export environment variables matching the SDK under test ( `export BUILD_LIST=openjdk` )
+* export BUILD_LIST=openjdk
 * make compile
 * make _sanity.openjdk
 
@@ -136,6 +136,6 @@ depends on openjdk test path
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
 * cd TKG
-* export environment variables matching the SDK under test ( `export BUILD_LIST=perf` )
+export BUILD_LIST=perf
 * make compile
 * make _IdleMicrobenchmark_J9
