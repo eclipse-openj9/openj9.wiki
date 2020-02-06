@@ -9,9 +9,8 @@ These are the general steps that we apply to running a great variety of tests.  
 1. git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation)
 1. cd openjdk-tests
 1. ./get.sh -t /testLocation/openjdk-tests
-1. cd TestConfig
+1. cd TKG
 1. export environment variables suitable for the SDK under test 
-1. make -f run_configure.mk   // generates test targets applicable to the platform, implementation and version
 1. make compile               // fetches test material and compiles it, based on build.xml files in the test directories
 1. make _< someTestTarget >    // executes the test target (can be test group, level, level.group or specific test). i.e., openjdk (all tests in openjdk group), sanity.functional (all functional tests labelled at sanity level), extended.system (all system tests labelled at extended level), jdk_math (the specific jdk_math target defined as part of openjdk group), MauveMultiThreadLoadTest_0 (the first variation of the specific system test called MauveMultiThreadLoadTest), etc
 
@@ -48,9 +47,8 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
-* cd TestConfig
+* cd TKG
 * export environment variables matching the SDK under test ( `export BUILD_LIST=functional` )
-* make -f run_configure.mk
 * make compile
 * make _extended.functional
 
@@ -60,9 +58,8 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
-* cd TestConfig
+* cd TKG
 * export environment variables matching the SDK under test ( `export BUILD_LIST=functional` ) 
-* make -f run_configure.mk
 * make compile
 * make -C ../functional/JIT_Test -f autoGen.mk _sanity
 
@@ -73,9 +70,8 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
-* cd TestConfig
+* cd TKG
 * export environment variables matching the SDK under test ( `export BUILD_LIST=system` )
-* make -f run_configure.mk
 * make compile
 * make _sanity.system
 
@@ -86,9 +82,8 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation)
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
-* cd TestConfig
+* cd TKG
 * export environment variables matching the SDK under test ( `export BUILD_LIST=openjdk` )
-* make -f run_configure.mk
 * make compile
 * make _sanity.openjdk
 
@@ -104,7 +99,7 @@ For this example, let's run a currently excluded test, java/lang/Class/GetModule
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
-* cd TestConfig
+* cd TKG
 * export environment variables matching the SDK under test
 ```
 export BUILD_LIST=openjdk 
@@ -118,7 +113,6 @@ export JDK_CUSTOM_TARGET=jdk/test/java/lang/Class/GetModuleTest.java // <- in jd
 ``` 
 depends on openjdk test path
 
-* make -f run_configure.mk
 * make compile
 * make _jdk_custom
 
@@ -129,9 +123,8 @@ depends on openjdk test path
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
-* cd TestConfig
+* cd TKG
 * export environment variables matching the SDK under test ( `export BUILD_LIST=external/scala` and `export EXTRA_DOCKER_ARGS="-v $TEST_JDK_HOME:/opt/java/openjdk"` )
-* make -f run_configure.mk
 * make compile
 * make _scala_test
 
@@ -142,8 +135,7 @@ depends on openjdk test path
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
 * ./get.sh -t /testLocation/openjdk-tests
-* cd TestConfig
+* cd TKG
 * export environment variables matching the SDK under test ( `export BUILD_LIST=perf` )
-* make -f run_configure.mk
 * make compile
 * make _IdleMicrobenchmark_J9
