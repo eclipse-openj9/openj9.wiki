@@ -8,7 +8,7 @@ These are the general steps that we apply to running a great variety of tests.  
 1. export TEST_JDK_HOME=/someLocation // set test JDK home. On windows, the windows path format is expected. (i.e., TEST_JDK_HOME=C:\someLocation )
 1. git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation)
 1. cd openjdk-tests
-1. ./get.sh -t /testLocation/openjdk-tests
+1. ./get.sh
 1. cd TKG
 1. export environment variables suitable for the SDK under test (i.e., export BUILD_LIST=functional )
 1. make compile               // fetches test material and compiles it, based on build.xml files in the test directories
@@ -46,7 +46,7 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * export TEST_JDK_HOME=/someLocation
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests
+* ./get.sh
 * cd TKG
 * export BUILD_LIST=functional
 * make compile
@@ -57,7 +57,7 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * export TEST_JDK_HOME=/someLocation
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests
+* ./get.sh
 * cd TKG
 * export BUILD_LIST=functional/JLM_Tests
 * make compile
@@ -69,7 +69,7 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * export TEST_JDK_HOME=/someLocation
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests
+* ./get.sh
 * cd TKG
 * export BUILD_LIST=system
 * make compile
@@ -81,7 +81,7 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * export TEST_JDK_HOME=/someLocation
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation)
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests
+* ./get.sh
 * cd TKG
 * export BUILD_LIST=openjdk
 * make compile
@@ -98,7 +98,7 @@ For this example, let's run a currently excluded test, java/lang/Class/GetModule
 * export TEST_JDK_HOME=/someLocation
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests
+* ./get.sh
 * cd TKG
 * export environment variables matching the SDK under test
 ```
@@ -122,7 +122,7 @@ depends on openjdk test path
 * export TEST_JDK_HOME=/someLocation
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests
+* ./get.sh
 * cd TKG
 * export environment variables matching the SDK under test ( `export BUILD_LIST=external/scala` and `export EXTRA_DOCKER_ARGS="-v $TEST_JDK_HOME:/opt/java/openjdk"` )
 * make compile
@@ -134,7 +134,7 @@ depends on openjdk test path
 * export TEST_JDK_HOME=/someLocation
 * git clone https://github.com/AdoptOpenJDK/openjdk-tests.git (to /testLocation) 
 * cd openjdk-tests
-* ./get.sh -t /testLocation/openjdk-tests
+* ./get.sh
 * cd TKG
 export BUILD_LIST=perf
 * make compile
