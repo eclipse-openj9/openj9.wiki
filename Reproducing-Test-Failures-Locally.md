@@ -136,6 +136,6 @@ depends on openjdk test path
 * cd openjdk-tests
 * ./get.sh
 * cd TKG
-export BUILD_LIST=perf
+export BUILD_LIST=perf/idle_micro
 * make compile
 * make _IdleMicrobenchmark_J9
