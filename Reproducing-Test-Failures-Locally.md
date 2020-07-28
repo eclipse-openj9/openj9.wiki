@@ -103,6 +103,7 @@ For this example, let's run a currently excluded test, java/lang/Class/GetModule
 * export environment variables matching the SDK under test
 ```
 export BUILD_LIST=openjdk 
+export TARGET=jdk_custom
 ```
 ```
 export JDK_CUSTOM_TARGET=test/jdk/java/lang/Class/GetModuleTest.java // <- in jdk9+, tests are in test/jdk/*
