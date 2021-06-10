@@ -1,0 +1,10 @@
+| # | Keywords | Topic | Key points | Presenter | Date | Recording Link |
+| ---- | ---- | ---- | ----- | ----- | ---- | ---- |
+| 1 | rerun link | I am a developer and need to try and reproduce a test failure reported in Issue X that I have been assigned to, now what?  | Test job naming convention, Rerun links, Test target name (from playlist) | Lan Xia |  May 18th, 2021 | [Recording link](https://youtu.be/o6HnRgbwk60?t=48) |
+| 2 | system_custom | I am a developer and need to try and reproduce system test failure using system_custom. How do I do that?  | time based example, iteration based example | Mesbah Alam |  May 25th, 2021 | [Recording link](https://youtu.be/Uc0kpfLUMa8?t=218) |
+| 3 | infra, machine config | I am a developer and need to check if a particular test failure is machine specific. What should I do?  | Rerun in Grinder on same machine, LABEL=<specific machine> | Longyu Zhang |  June 1st, 2021 | [Recording link](https://youtu.be/q6AcE63iydM?t=57) |
+| 4 | infra, machine config | I am a developer and need to check if a particular test failure is machine specific. What should I do?  | Rerun in Grinder on same machine, LABEL=`<hotname of specific machine>` | Lan Xia |  June 8th, 2021 | [Recording link](https://youtu.be/NBXxP7_EJHo?t=221) |
+| 5 |  Local runs, underlying frameworks | I am a developer that wants to run some tests locally.  I am hitting an error, how do I troubleshoot it?    | where to find documentation, understanding test grouping and granularity, doc for underlying frameworks versus TKG layer (and preference for support), ensure prereqs installed (at correct levels), ensure env vars set (minimally TEST_JDK_HOME and BUILD_LIST), examples of common issues | Shelley Lambert |  June 15th, 2021 | Recording link |
+
+
+
