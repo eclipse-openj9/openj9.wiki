@@ -6,7 +6,7 @@
 | 4 | intermittent | I am a developer and need to check if a particular test failure is intermittent. What should I do? | TRSS deep history, Grinders with ITERATIONS, Grinder with PARALLEL= NodesByIterations | Lan Xia |  June 8th, 2021 | [Recording link](https://youtu.be/NBXxP7_EJHo?t=221) |
 | 5 |  Local runs, underlying frameworks | I am a developer that wants to run some tests locally.  I am hitting an error, how do I troubleshoot it?    | where to find documentation, understanding test grouping and granularity, doc for underlying frameworks versus TKG layer (and preference for support), ensure prereqs installed (at correct levels), ensure env vars set (minimally TEST_JDK_HOME and BUILD_LIST), examples of common issues | Shelley Lambert |  June 15th, 2021 | [Recording Link](https://youtu.be/nFCKIak5IOg?t=97) |
 | 6 | jdk_custom | I am a developer and need to try and reproduce openjdk test failure using jdk_custom (and tools_custom). How do I do that? | jdk_custom, langtools_custom | Sophia Guo | Jun 22, 2021 | [Recording Link](https://youtu.be/tKWfbAufKnU?t=14)|
-| 7 |JVM options | I am a developer and I want to rerun a test with different JVM options, even some terribly hard to parse JIT options, what now?| EXTRA_OPTIONS, JVM_OPTIONS| Lan Xia | Jun 29, 2021| |
+| 7 |JVM options | I am a developer and I want to rerun a test with different JVM options, what now?| EXTRA_OPTIONS, JVM_OPTIONS| Lan Xia | Jun 29, 2021| |
 
 
 
