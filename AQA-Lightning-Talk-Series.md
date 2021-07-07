@@ -7,6 +7,7 @@
 | 5 |  Local runs, underlying frameworks | I am a developer that wants to run some tests locally.  I am hitting an error, how do I troubleshoot it?    | where to find documentation, understanding test grouping and granularity, doc for underlying frameworks versus TKG layer (and preference for support), ensure prereqs installed (at correct levels), ensure env vars set (minimally TEST_JDK_HOME and BUILD_LIST), examples of common issues | Shelley Lambert |  June 15th, 2021 | [Recording Link](https://youtu.be/nFCKIak5IOg?t=97) |
 | 6 | jdk_custom | I am a developer and need to try and reproduce openjdk test failure using jdk_custom (and tools_custom). How do I do that? | jdk_custom, langtools_custom | Sophia Guo | Jun 22, 2021 | [Recording Link](https://youtu.be/tKWfbAufKnU?t=14)|
 | 7 |JVM options | I am a developer and I want to rerun a test with different JVM options, what now?| EXTRA_OPTIONS, JVM_OPTIONS| Lan Xia | Jul 6, 2021| |
+| 8 |run disabled targets | I am a developer that wants to run a disabled test target, can I do that without re-enabling it in a branch? Also, how to list all of the disabled targets for a particular test group? | _disabled.sanity.openjdk <br> _echo.disabled.sanity.openjdk | Renfei Wang | July 13, 2021 | |
 
 
 
