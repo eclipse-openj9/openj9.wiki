@@ -8,6 +8,7 @@
 | 6 | jdk_custom | I am a developer and need to try and reproduce openjdk test failure using jdk_custom (and tools_custom). How do I do that? | jdk_custom, langtools_custom | Sophia Guo | Jun 22, 2021 | [Recording Link](https://youtu.be/tKWfbAufKnU?t=14)|
 | 7 |JVM options | I am a developer and I want to rerun a test with different JVM options, what now?| EXTRA_OPTIONS, JVM_OPTIONS| Lan Xia | Jul 6, 2021| |
 | 8 |run disabled targets | I am a developer that wants to run a disabled test target, can I do that without re-enabling it in a branch? Also, how to list all of the disabled targets for a particular test group? | _disabled.sanity.openjdk <br> _echo.disabled.sanity.openjdk | Renfei Wang | July 13, 2021 | |
+| 9 | TRSS | I'd like a higher level view of tests running against a particular pipeline in Jenkins, how can I do that?  Intro to TRSS | | Lan Xia | July 20, 2021|
 
 
 
