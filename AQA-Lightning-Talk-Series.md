@@ -10,6 +10,6 @@
 | 8 |run disabled targets | I am a developer that wants to run a disabled test target, can I do that without re-enabling it in a branch? Also, how to list all of the disabled targets for a particular test group? | _disabled.sanity.openjdk <br> _echo.disabled.sanity.openjdk | Renfei Wang | July 13, 2021 |[Recording Link](https://youtu.be/2JTFpaAmGiE?t=26) |
 | 9 | TRSS Intro | I'd like a higher level view of tests running against a particular pipeline in Jenkins, how can I do that?  Intro to TRSS | | Lan Xia | July 20, 2021|[Recording Link](https://youtu.be/cbgT67B_hPQ?t=17) |
 | 10 | TRSS Triage | I am a developer and how can TRSS help me to triage? | All Platforms, Deep History, Possible Issues, Jenkins Link, etc |Oscar Qian | July 27, 2021|[Recording Link](https://youtu.be/-GwOUcBMggY?t=32) |
-
-
+| 11 | TRSS Create New Git Issue | I am a developer and how can TRSS Create New Git Issue help me to triage? | Create New Git Issue |Oscar Qian | Aug 10, 2021|Recording Link |
+| 12 | vendor repo | I am a developer and need to try and reproduce failure reported from other repos (i.e., smoke test, internal tests, etc), what should I do? | VENDOR_TEST_REPOS <br/> VENDOR_TEST_BRANCHES <br/> VENDOR_TEST_SHAS  <br/> VENDOR_TEST_DIRS |Mesbah Alam | Aug 16, 2021|Recording Link |
 
