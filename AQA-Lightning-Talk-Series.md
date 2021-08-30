@@ -13,3 +13,4 @@
 | 11 | TRSS Create New Git Issue | I am a developer and how can TRSS Create New Git Issue help me to triage? | Create New Git Issue |Oscar Qian | Aug 10th, 2021|Recording Link |
 | 12 | vendor repo | I am a developer and need to try and reproduce failure reported from other repos (i.e., smoke test, internal tests, etc), what should I do? | VENDOR_TEST_REPOS <br/> VENDOR_TEST_BRANCHES <br/> VENDOR_TEST_SHAS  <br/> VENDOR_TEST_DIRS |Mesbah Alam | Aug 17th, 2021|Recording Link |
 | 13 | TRSS docker images | how to run TRSS docker images locally? | |Oscar Qian | Aug 24th, 2021|Recording Link |
+| 14 | TRSS Release Summary Report | I am triaging a release pipeline and want a summary of build and test failures, and create a summary report, how do I do that? | | Lan Xia | Aug 30th, 2021|Recording Link |
