@@ -14,3 +14,4 @@
 | 12 | vendor repo | I am a developer and need to try and reproduce failure reported from other repos (i.e., smoke test, internal tests, etc), what should I do? | VENDOR_TEST_REPOS <br/> VENDOR_TEST_BRANCHES <br/> VENDOR_TEST_SHAS  <br/> VENDOR_TEST_DIRS |Mesbah Alam | Aug 17th, 2021|[Recording Link](https://youtu.be/8xglu6HwQjQ?t=54) |
 | 13 | TRSS Release Summary Report | I am triaging a release pipeline and want a summary of build and test failures, and create a summary report, how do I do that? | | Lan Xia | Aug 30th, 2021|Recording Link |
 | 14 | Grinder with Openj9 Nightly | I am a developer and how to get Openj9 Nightly for testing? | SDK_RESOURCE=nightly<br/> CUSTOMIZED_SDK_URL=<artifactory URL upto the SDK job name, the Grinder will download the latest SDK>| Lan Xia | Nov 9th, 2021|Recording Link |
+| 15 | Dynamic Compilation | How to compile effectively with the related tests only? | DYNAMIC_COMPILE | Renfei Wang | Nov 22, 2021|Recording Link |
