@@ -15,3 +15,4 @@
 | 13 | TRSS Release Summary Report | I am triaging a release pipeline and want a summary of build and test failures, and create a summary report, how do I do that? | | Lan Xia | Aug 30th, 2021|[Recording Link](https://youtu.be/9vHPOIux1-A?t=81) |
 | 14 | Grinder with Openj9 Nightly | I am a developer and how to get Openj9 Nightly for testing? | SDK_RESOURCE=nightly<br/> CUSTOMIZED_SDK_URL=<artifactory URL upto the SDK job name, the Grinder will download the latest SDK>| Lan Xia | Nov 9th, 2021|[Recording Link](https://youtu.be/qEUtZAzW-t4?t=65) |
 | 15 | Dynamic Compilation | How to compile effectively with the related tests only? | DYNAMIC_COMPILE | Renfei Wang | Nov 22, 2021|[Recording Link](https://youtu.be/QkAVc2VPblI?t=58) |
+| 16 | Grinder with Openj9 Nightly Update | how to get Openj9 Nightly for testing? | SDK_RESOURCE=nightly<br/> CUSTOMIZED_SDK_URL=<artifactory URL with parameters>| Lan Xia | Apr 5, 2022| Recording Link |
