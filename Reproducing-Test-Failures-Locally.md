@@ -117,6 +117,8 @@ depends on openjdk test path
 * make compile
 * make _jdk_custom
 
+jtreg doc: https://openjdk.org/jtreg/command-help.html
+
 ## External tests
 ### Run scala tests in external group on jdk8-x86-64_linux_openj9 SDK (in Docker container)
 * Build or unpack the jdk8-x86-64_linux_openj9 SDK to /someLocation
