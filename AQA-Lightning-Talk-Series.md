@@ -16,3 +16,5 @@
 | 14 | Grinder with Openj9 Nightly | I am a developer and how to get Openj9 Nightly for testing? | SDK_RESOURCE=nightly<br/> CUSTOMIZED_SDK_URL=`<artifactory URL upto the SDK job name, the Grinder will download the latest SDK>` | Lan Xia | Nov 9th, 2021|[Recording Link](https://youtu.be/qEUtZAzW-t4?t=65) |
 | 15 | Dynamic Compilation | How to compile effectively with the related tests only? | DYNAMIC_COMPILE | Renfei Wang | Nov 22, 2021|[Recording Link](https://youtu.be/QkAVc2VPblI?t=58) |
 | 16 | Grinder with Openj9 Nightly Update | how to get Openj9 Nightly for testing? | SDK_RESOURCE=nightly<br/> CUSTOMIZED_SDK_URL=`<artifactory URL with parameters>` | Lan Xia | Apr 5, 2022| [Recording Link](https://www.youtube.com/watch?v=EnZxCFxJfTc&t=52s) |
+| 17 | Grinder with TKG_ITERATIONS | how to use TKG_ITERATIONS with EXIT_FAILURE or EXIT_SUCCESS for testing? |  | Renfei Wang | Mar 7, 2023| Recording Link |
+| 18 | jdk_custom rerun link | how to use jdk_custom rerun link for testing? |  | Sophia Guo | Mar 14, 2023| Recording Link |
