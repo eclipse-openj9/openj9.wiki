@@ -52,6 +52,10 @@ If needed, users can turn off the auto-detection by setting AUTO_DETECT=off. If 
 * make compile
 * make _extended.functional
 
+```
+export NATIVE_TEST_LIBS=<path to native test libraries> (default to native-test-libs folder at same level as TEST_JDK_HOME)
+```
+
 ### Run the sanity tests in the functional/JLM_Tests directory on jdk10_x86-64_linux_openj9 SDK
 * Build or unpack the jdk10_x86-64_linux_openj9 SDK to /someLocation
 * export TEST_JDK_HOME=/someLocation
