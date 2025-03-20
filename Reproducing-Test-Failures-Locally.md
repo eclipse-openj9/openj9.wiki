@@ -127,7 +127,7 @@ make _jdk_custom
 
 2. To run hotspot_custom_j9
 ```
-HOTSPOT_CUSTOM_J9_TARGET=serviceability/jvmti/GetSystemProperty/JvmtiGetSystemPropertyTest.java   //openjdk test path
+export HOTSPOT_CUSTOM_J9_TARGET=serviceability/jvmti/GetSystemProperty/JvmtiGetSystemPropertyTest.java   //openjdk test path
 make compile
 make _hotspot_custom_j9
 ```
