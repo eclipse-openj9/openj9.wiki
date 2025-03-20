@@ -106,20 +106,31 @@ For this example, let's run a currently excluded test, java/lang/Class/GetModule
 * cd TKG
 * export environment variables matching the SDK under test
 ```
-export BUILD_LIST=openjdk 
-export TARGET=jdk_custom
+export BUILD_LIST=openjdk
 ```
+* if the native test library is needed, set TESTIMAGE_PATH. Otherwise, skip this step.
 ```
-export JDK_CUSTOM_TARGET=test/jdk/java/lang/Class/GetModuleTest.java // <- in jdk9+, tests are in test/jdk/*
+export TESTIMAGE_PATH=/openj9-openjdk-jdk24/build/linux-x86_64-server-release/images/test/    //path to <local_SDK_build>/images/tests/
 ```
-or
-```
-export JDK_CUSTOM_TARGET=jdk/test/java/lang/Class/GetModuleTest.java // <- in jdk8, tests are in jdk/test/*
-``` 
-depends on openjdk test path
 
-* make compile
-* make _jdk_custom
+There are two jdk custom targets:
+- jdk_custom - for openjdk tests that are under jdk/test
+- hotspot_custom_j9 - for openjdk tests that are under hotspot/test
+
+1. To run jdk_custom:
+```
+export JDK_CUSTOM_TARGET=java/math/BigInteger/BigIntegerTest.java    //openjdk test path
+make compile
+make _jdk_custom
+``` 
+
+
+2. To run hotspot_custom_j9
+```
+HOTSPOT_CUSTOM_J9_TARGET=serviceability/jvmti/GetSystemProperty/JvmtiGetSystemPropertyTest.java   //openjdk test path
+make compile
+make _hotspot_custom_j9
+```
 
 
 ## External tests
