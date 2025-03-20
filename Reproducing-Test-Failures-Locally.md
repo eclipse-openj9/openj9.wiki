@@ -114,8 +114,8 @@ export TESTIMAGE_PATH=/openj9-openjdk-jdk24/build/linux-x86_64-server-release/im
 ```
 
 There are two jdk custom targets:
-- jdk_custom - for openjdk tests that are under jdk/test
-- hotspot_custom_j9 - for openjdk tests that are under hotspot/test
+- jdk_custom - for openjdk tests that are under [jdk/test folder](https://github.com/ibmruntimes/openj9-openjdk-jdk11/tree/openj9/test/jdk)
+- hotspot_custom_j9 - for openjdk tests that are under [test/hotspot/jtreg folder](https://github.com/ibmruntimes/openj9-openjdk-jdk11/tree/openj9/test/hotspot/jtreg)
 
 1. To run jdk_custom:
 ```
