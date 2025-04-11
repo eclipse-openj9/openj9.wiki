@@ -93,7 +93,7 @@ export NATIVE_TEST_LIBS=<path to native test libraries> (default to native-test-
 
 **Note**: if tests need native libraries, please export test image path. This is used to construct `-nativepath` in [openjdk.mk](https://github.com/adoptium/aqa-tests/blob/master/openjdk/openjdk.mk). For example,
 ```
-export TESTIMAGE_PATH = "$WORKSPACE/jdkbinary/openjdk-test-image" (to /yourTestImageLocation)
+export TESTIMAGE_PATH="$WORKSPACE/jdkbinary/openjdk-test-image" (to /yourTestImageLocation)
 ```
 
 ### Run specific test class from openjdk tests on jdk11-linux-s390x-openj9 SDK
