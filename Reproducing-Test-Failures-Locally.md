@@ -124,12 +124,18 @@ make compile
 make _jdk_custom
 ``` 
 
-
 2. To run hotspot_custom_j9
 ```
 export HOTSPOT_CUSTOM_J9_TARGET=serviceability/jvmti/GetSystemProperty/JvmtiGetSystemPropertyTest.java   //openjdk test path
 make compile
 make _hotspot_custom_j9
+```
+
+### Set JVM options into jtreg harness (for openjdk tests)
+- To increase test output maxOutputSize, set APPLICATION_OPTIONS
+
+```
+ export APPLICATION_OPTIONS=-Djavatest.maxOutputSize=900000
 ```
 
 
